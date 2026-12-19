@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 720" width="1920" height="1440" font-family="Helvetica, Arial, sans-serif">
+  <rect width="960" height="720" fill="#ffffff"/>
+  <!-- Rumflader -->
+  <g stroke="none">
+    <rect x="50" y="60" width="450" height="323" fill="#e8eef7"/>               <!-- Stue -->
+    <rect x="50" y="383" width="200" height="250" fill="#e6f2ec"/>              <!-- Spisestue -->
+    <rect x="250" y="383" width="250" height="250" fill="#fbf3e2"/>             <!-- Køkken -->
+    <rect x="510" y="60" width="160" height="238" fill="#eaf4e6"/>              <!-- Bad -->
+    <rect x="670" y="60" width="235" height="312" fill="#f0ecf7"/>              <!-- Soveværelse -->
+    <rect x="510" y="298" width="160" height="335" fill="#f5f1e9"/>             <!-- Entré -->
+    <rect x="497" y="335" width="16" height="47" fill="#f5f1e9"/>               <!-- dørhul stue/entré -->
+    <rect x="670" y="372" width="235" height="261" fill="#e6f0f6"/>             <!-- Kontor -->
+  </g>
+  <!-- Vægge -->
+  <g fill="none" stroke="#2b2b2b" stroke-width="7" stroke-linecap="square" stroke-linejoin="miter">
+    <polyline points="500,335 500,60 50,60 50,633 500,633 500,382"/>
+    <line x1="457" y1="383" x2="500" y2="383"/>
+    <polyline points="510,335 510,60 905,60 905,633 615,633"/>
+    <polyline points="553,633 510,633 510,382"/>
+    <line x1="670" y1="60" x2="670" y2="316"/>
+    <line x1="670" y1="366" x2="670" y2="401"/>
+    <line x1="670" y1="452" x2="670" y2="633"/>
+    <line x1="510" y1="298" x2="528" y2="298"/>
+    <line x1="578" y1="298" x2="670" y2="298"/>
+    <line x1="670" y1="372" x2="905" y2="372"/>
+  </g>
+  <!-- Døre -->
+  <g fill="none" stroke="#2b2b2b" stroke-width="1.6">
+    <line x1="528" y1="298" x2="528" y2="248"/><path d="M528,248 A50,50 0 0 1 578,298" stroke-dasharray="3 3"/>
+    <line x1="512" y1="382" x2="562" y2="382"/><path d="M562,382 A50,47 0 0 0 512,335" stroke-dasharray="3 3"/>
+    <line x1="670" y1="366" x2="620" y2="366"/><path d="M620,366 A50,50 0 0 1 670,316" stroke-dasharray="3 3"/>
+    <line x1="670" y1="401" x2="721" y2="401"/><path d="M721,401 A51,51 0 0 1 670,452" stroke-dasharray="3 3"/>
+    <line x1="551" y1="633" x2="551" y2="685"/><path d="M551,685 A64,52 0 0 0 615,633" stroke-dasharray="3 3"/>
+  </g>
+  <!-- Etiketter -->
+  <g fill="#2b2b2b" text-anchor="middle" font-size="17" font-weight="600" letter-spacing="0.5">
+    <text x="275" y="224">Stue</text>
+    <text x="150" y="519">Spisestue</text>
+    <text x="375" y="491">Køkken</text>
+    <text x="590" y="184">Bad</text>
+    <text x="788" y="201">Soveværelse</text>
+    <text x="590" y="502">Entré</text>
+    <text x="788" y="508">Kontor</text>
+  </g>
+</svg>

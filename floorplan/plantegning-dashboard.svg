@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 640" width="1680" height="1280" font-family="Verdana, Tahoma, 'DejaVu Sans', sans-serif">
+  <defs>
+    <pattern id="dots" width="6" height="6" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="1.1" fill="#c9a514"/>
+    </pattern>
+    <pattern id="hdr" width="6" height="6" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="1.1" fill="#cbbd8f"/>
+    </pattern>
+  </defs>
+  <rect width="840" height="640" fill="#e4d5a7"/>
+  <text x="28" y="38" font-size="15" fill="#111">floor plan</text>
+  <rect x="690" y="18" width="126" height="24" fill="url(#hdr)"/>
+
+  <g transform="translate(10,50)" stroke="#e4d5a7" stroke-width="10" stroke-linejoin="miter">
+    <!-- off -->
+    <polygon points="40,40 435,40 435,325 215,325 215,335 40,335" fill="#000"/>
+    <polygon points="40,335 215,335 215,545 40,545" fill="#000"/>
+    <polygon points="445,40 585,40 585,250 445,250" fill="#000"/>
+    <polygon points="585,315 780,315 780,525 585,525" fill="#000"/>
+    <!-- on -->
+    <polygon points="215,325 435,325 435,545 405,545 405,500 215,500" fill="#ffd21f"/>
+    <polygon points="585,40 790,40 790,280 660,280 660,315 585,315" fill="#ffd21f"/>
+    <polygon points="445,250 585,250 585,545 445,545" fill="#ffd21f"/>
+  </g>
+  <!-- prikstriber på tændte rum (som dimmer-kanten i kortene) -->
+  <g transform="translate(10,50)">
+    <rect x="404" y="335" width="18" height="155" fill="url(#dots)"/>
+    <rect x="757" y="50" width="18" height="220" fill="url(#dots)"/>
+    <rect x="555" y="260" width="18" height="275" fill="url(#dots)"/>
+  </g>
+
+  <g transform="translate(10,50)" font-weight="bold">
+    <!-- rumnavne -->
+    <g font-size="16">
+      <text x="62" y="78" fill="#fff">living room</text>
+      <text x="62" y="372" fill="#fff">dining room</text>
+      <text x="237" y="362" fill="#000">kitchen</text>
+      <text x="462" y="78" fill="#fff">bathroom</text>
+      <text x="602" y="78" fill="#000">bedroom</text>
+      <text x="462" y="288" fill="#000">hall</text>
+      <text x="602" y="352" fill="#fff">office</text>
+    </g>
+    <!-- små undertekster -->
+    <g font-size="10" font-weight="normal">
+      <text x="62" y="96" fill="#bbb">1 light</text>
+      <text x="62" y="390" fill="#bbb">no lights</text>
+      <text x="237" y="380" fill="#333">1 light</text>
+      <text x="462" y="96" fill="#bbb">1 light</text>
+      <text x="602" y="96" fill="#333">bedroom · floor</text>
+      <text x="462" y="306" fill="#333">motion 00:05</text>
+      <text x="602" y="370" fill="#bbb">light · plug</text>
+    </g>
+    <!-- tilstand, roteret som i kortene -->
+    <g font-size="24" text-anchor="middle">
+      <text transform="translate(406,182) rotate(90)" fill="#fff">off</text>
+      <text transform="translate(378,412) rotate(90)" fill="#000">on</text>
+      <text transform="translate(556,145) rotate(90)" fill="#fff">off</text>
+      <text transform="translate(731,160) rotate(90)" fill="#000">on</text>
+      <text transform="translate(527,398) rotate(90)" fill="#000">on</text>
+      <text transform="translate(751,420) rotate(90)" fill="#fff">off</text>
+    </g>
+    <!-- stort tal: tændte rum -->
+    <text x="62" y="300" font-size="44" fill="#fff">3<tspan font-size="20">/7</tspan></text>
+    <text x="64" y="318" font-size="10" font-weight="normal" fill="#bbb">rooms lit</text>
+  </g>
+</svg>

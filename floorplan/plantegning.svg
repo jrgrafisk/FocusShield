@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 610" width="1680" height="1220" font-family="Helvetica, Arial, sans-serif">
+  <rect width="840" height="610" fill="#ffffff"/>
+  <g transform="translate(20,10)">
+    <!-- Rumflader -->
+    <g stroke="none">
+      <polygon points="40,40 435,40 435,325 215,325 215,335 40,335" fill="#e8eef7"/>
+      <polygon points="40,335 215,335 215,545 40,545" fill="#e6f2ec"/>
+      <polygon points="215,325 435,325 435,545 405,545 405,500 215,500" fill="#fbf3e2"/>
+      <polygon points="445,40 585,40 585,250 445,250" fill="#eaf4e6"/>
+      <polygon points="585,40 790,40 790,280 660,280 660,315 585,315" fill="#f0ecf7"/>
+      <polygon points="445,250 585,250 585,545 445,545" fill="#f5f1e9"/>
+      <polygon points="585,315 780,315 780,525 585,525" fill="#e6f0f6"/>
+      <rect x="433" y="280" width="14" height="45" fill="#f5f1e9"/>
+    </g>
+    <!-- Vægge -->
+    <g fill="none" stroke="#2b2b2b" stroke-width="7" stroke-linecap="square" stroke-linejoin="miter">
+      <!-- Ydervægge, venstre blok (åben stue/køkken/spisestue) -->
+      <polyline points="435,280 435,40 40,40 40,545 215,545 215,500 405,500 405,545 435,545 435,325"/>
+      <!-- Delvise skillevægge i det åbne område -->
+      <line x1="40" y1="335" x2="90" y2="335"/>
+      <line x1="400" y1="325" x2="435" y2="325"/>
+      <line x1="215" y1="500" x2="215" y2="470"/>
+      <!-- Højre blok -->
+      <polyline points="445,280 445,40 790,40 790,280 660,280 660,315 780,315 780,525 585,525 585,545 540,545"/>
+      <polyline points="480,545 445,545 445,325"/>
+      <line x1="585" y1="40" x2="585" y2="265"/>
+      <line x1="585" y1="315" x2="660" y2="315"/>
+      <line x1="585" y1="310" x2="585" y2="340"/>
+      <line x1="585" y1="388" x2="585" y2="525"/>
+      <line x1="445" y1="250" x2="460" y2="250"/>
+      <line x1="505" y1="250" x2="585" y2="250"/>
+    </g>
+    <!-- Døre -->
+    <g fill="none" stroke="#2b2b2b" stroke-width="1.6">
+      <!-- Stue -> Entré -->
+      <line x1="445" y1="325" x2="490" y2="325"/><path d="M490,325 A45,45 0 0 0 445,280" stroke-dasharray="3 3"/>
+      <!-- Bad (slår ind i badet) -->
+      <line x1="460" y1="250" x2="460" y2="205"/><path d="M460,205 A45,45 0 0 1 505,250" stroke-dasharray="3 3"/>
+      <!-- Soveværelse -->
+      <line x1="585" y1="310" x2="540" y2="310"/><path d="M540,310 A45,45 0 0 1 585,265" stroke-dasharray="3 3"/>
+      <!-- Kontor -->
+      <line x1="585" y1="340" x2="630" y2="340"/><path d="M630,340 A48,48 0 0 1 585,388" stroke-dasharray="3 3"/>
+      <!-- Hoveddør -->
+      <line x1="480" y1="545" x2="480" y2="590"/><path d="M480,590 A60,45 0 0 0 540,545" stroke-dasharray="3 3"/>
+    </g>
+    <!-- Etiketter -->
+    <g fill="#2b2b2b" text-anchor="middle" font-size="17" font-weight="600" letter-spacing="0.5">
+      <text x="237" y="185">Stue</text>
+      <text x="127" y="445">Spisestue</text>
+      <text x="320" y="420">Køkken</text>
+      <text x="515" y="150">Bad</text>
+      <text x="690" y="165">Soveværelse</text>
+      <text x="515" y="430">Entré</text>
+      <text x="682" y="425">Kontor</text>
+    </g>
+  </g>
+</svg>
